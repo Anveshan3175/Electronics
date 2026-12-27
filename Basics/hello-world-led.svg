@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Arial, Helvetica, sans-serif" fill="#1f2933" role="img" aria-labelledby="title desc">
+  <title id="title">Hello World: light an LED</title>
+  <desc id="desc">Series circuit: 9 V battery positive terminal, to a 470 ohm resistor, to the anode of a red LED, and from its cathode back to the battery negative terminal.</desc>
+  <rect width="900" height="620" fill="#ffffff"/>
+
+  <text x="450" y="48" font-size="28" font-weight="bold" text-anchor="middle">Hello World: light an LED</text>
+
+  <!-- Wires -->
+  <g fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M250 292 V170 H380"/>
+    <path d="M500 170 H630 V285"/>
+    <path d="M630 335 V470 H250 V328"/>
+    <!-- R1 -->
+    <path d="M380 170 l10 -18 l20 36 l20 -36 l20 36 l20 -36 l20 36 l10 -18"/>
+    <!-- B1: long plate is positive; two cells drawn to represent a battery -->
+    <path d="M220 292 H280 M235 304 H265 M220 316 H280 M235 328 H265"/>
+    <!-- D1 -->
+    <path d="M600 285 H660 L630 335 Z" fill="#e02424"/>
+    <path d="M600 335 H660"/>
+  </g>
+
+  <!-- Light leaving the LED -->
+  <g stroke="#e02424" stroke-width="3" fill="#e02424" stroke-linecap="round">
+    <path d="M668 296 L690 274"/><path d="M698 266 L694 281 L683 270 Z" stroke="none"/>
+    <path d="M676 316 L698 294"/><path d="M706 286 L702 301 L691 290 Z" stroke="none"/>
+  </g>
+
+  <!-- Conventional current direction -->
+  <g fill="#1a56db">
+    <path d="M334 170 l-16 -9 v18 z"/>
+    <path d="M582 170 l-16 -9 v18 z"/>
+    <path d="M432 470 l16 -9 v18 z"/>
+    <text x="440" y="450" font-size="17" text-anchor="middle">Current I ≈ 15 mA, from + to −</text>
+  </g>
+
+  <!-- Labels -->
+  <g font-size="17">
+    <text x="440" y="108" font-size="20" font-weight="bold" text-anchor="middle">R1: Resistor</text>
+    <text x="440" y="132" text-anchor="middle">470 Ω, ¼ W</text>
+
+    <text x="195" y="306" font-size="20" font-weight="bold" text-anchor="end">B1: Battery</text>
+    <text x="195" y="330" text-anchor="end">9 V</text>
+    <text x="264" y="280" font-size="24" font-weight="bold">+</text>
+    <text x="264" y="354" font-size="24" font-weight="bold">−</text>
+
+    <text x="720" y="306" font-size="20" font-weight="bold">D1: Red LED</text>
+    <text x="720" y="330">about 2 V drop</text>
+    <text x="646" y="222">Anode (+)</text>
+    <text x="646" y="243">longer leg</text>
+    <text x="646" y="368">Cathode (−)</text>
+    <text x="646" y="389">shorter leg, flat side</text>
+  </g>
+
+  <!-- Why 470 ohms -->
+  <rect x="150" y="510" width="600" height="80" rx="8" fill="#f1f5f9"/>
+  <g font-size="17" text-anchor="middle">
+    <text x="450" y="543">Ohm’s law: I = (9 V − 2 V) ÷ 470 Ω ≈ 15 mA</text>
+    <text x="450" y="571">Always keep R1 in the circuit. Without it, the LED can burn out.</text>
+  </g>
+</svg>
