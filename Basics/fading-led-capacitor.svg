@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" font-family="Arial, Helvetica, sans-serif" fill="#1f2933" role="img" aria-labelledby="title desc">
+  <title id="title">Fading LED: see a capacitor store charge</title>
+  <desc id="desc">The 9 V battery positive terminal connects through push button S1 and 100 ohm resistor R2 to node A. From node A, a 2200 microfarad electrolytic capacitor C1 goes to battery negative, with its positive leg at node A. Also from node A, 470 ohm resistor R1 and a red LED in series go to battery negative. Holding S1 charges C1 and lights the LED. Releasing S1 lets C1 discharge through R1 and the LED, which fades out.</desc>
+  <rect width="1200" height="960" fill="#ffffff"/>
+
+  <text x="600" y="50" font-size="28" font-weight="bold" text-anchor="middle">Fading LED: see a capacitor store charge</text>
+
+  <!-- Wires -->
+  <g fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M220 362 V190 H285"/>
+    <path d="M355 190 H430"/>
+    <path d="M550 190 H720"/>
+    <path d="M840 190 H930 V350"/>
+    <path d="M930 400 V570 H220 V398"/>
+    <path d="M620 190 V368"/>
+    <path d="M620 386 V570"/>
+    <!-- S1: normally open push button -->
+    <circle cx="291" cy="190" r="6" fill="#ffffff"/>
+    <circle cx="349" cy="190" r="6" fill="#ffffff"/>
+    <path d="M283 172 H357 M320 172 V152 M306 152 H334"/>
+    <!-- R2 -->
+    <path d="M430 190 l10 -18 l20 36 l20 -36 l20 36 l20 -36 l20 36 l10 -18"/>
+    <!-- R1 -->
+    <path d="M720 190 l10 -18 l20 36 l20 -36 l20 36 l20 -36 l20 36 l10 -18"/>
+    <!-- B1: long plate is positive; two cells drawn to represent a battery -->
+    <path d="M190 362 H250 M205 374 H235 M190 386 H250 M205 398 H235"/>
+    <!-- C1: straight plate is positive, curved plate is negative -->
+    <path d="M585 368 H655"/>
+    <path d="M585 398 Q620 374 655 398"/>
+    <!-- D1 -->
+    <path d="M900 350 H960 L930 400 Z" fill="#e02424"/>
+    <path d="M900 400 H960"/>
+  </g>
+  <circle cx="620" cy="190" r="6"/>
+  <circle cx="620" cy="570" r="6"/>
+
+  <!-- Light leaving the LED -->
+  <g stroke="#e02424" stroke-width="3" fill="#e02424" stroke-linecap="round">
+    <path d="M968 361 L990 339"/><path d="M998 331 L994 346 L983 335 Z" stroke="none"/>
+    <path d="M976 381 L998 359"/><path d="M1006 351 L1002 366 L991 355 Z" stroke="none"/>
+  </g>
+
+  <!-- Step 1: charging, conventional current direction -->
+  <g fill="#1a56db">
+    <path d="M400 190 l-16 -9 v18 z"/>
+    <path d="M594 190 l-16 -9 v18 z"/>
+    <path d="M620 290 l-9 -16 h18 z"/>
+    <path d="M412 570 l16 -9 v18 z"/>
+    <text x="420" y="262" font-size="20" font-weight="bold" text-anchor="middle">1. Hold S1</text>
+    <text x="420" y="287" font-size="17" text-anchor="middle">C1 charges, LED lights</text>
+  </g>
+
+  <!-- Step 2: discharging loop, conventional current direction -->
+  <g fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="9 7">
+    <path d="M660 340 V240 Q660 225 675 225 H870 Q885 225 885 240 V520 Q885 535 870 535 H675 Q660 535 660 520 V432"/>
+  </g>
+  <g fill="#b45309">
+    <path d="M788 225 l-16 -9 v18 z"/>
+    <path d="M885 462 l-9 -16 h18 z"/>
+    <path d="M764 535 l16 -9 v18 z"/>
+    <text x="772" y="372" font-size="20" font-weight="bold" text-anchor="middle">2. Release S1</text>
+    <text x="772" y="397" font-size="17" text-anchor="middle">C1 feeds the LED,</text>
+    <text x="772" y="419" font-size="17" text-anchor="middle">which fades out</text>
+  </g>
+
+  <!-- Labels -->
+  <g font-size="17">
+    <text x="320" y="110" font-size="20" font-weight="bold" text-anchor="middle">S1: Push button</text>
+    <text x="320" y="134" text-anchor="middle">normally open</text>
+
+    <text x="490" y="110" font-size="20" font-weight="bold" text-anchor="middle">R2: Resistor</text>
+    <text x="490" y="134" text-anchor="middle">100 Ω, ¼ W</text>
+
+    <text x="780" y="110" font-size="20" font-weight="bold" text-anchor="middle">R1: Resistor</text>
+    <text x="780" y="134" text-anchor="middle">470 Ω, ¼ W</text>
+
+    <text x="620" y="170" text-anchor="middle">A</text>
+
+    <text x="165" y="376" font-size="20" font-weight="bold" text-anchor="end">B1: Battery</text>
+    <text x="165" y="400" text-anchor="end">9 V</text>
+    <text x="234" y="350" font-size="24" font-weight="bold">+</text>
+    <text x="234" y="424" font-size="24" font-weight="bold">−</text>
+
+    <text x="565" y="376" font-size="20" font-weight="bold" text-anchor="end">C1: Electrolytic capacitor</text>
+    <text x="565" y="400" text-anchor="end">2200 µF, 16 V or more</text>
+    <text x="604" y="350" font-size="24" font-weight="bold" text-anchor="end">+</text>
+    <text x="604" y="424" font-size="24" font-weight="bold" text-anchor="end">−</text>
+    <text x="604" y="466" text-anchor="end">Longer leg (+) to A</text>
+    <text x="604" y="490" text-anchor="end">Striped side (−) to battery −</text>
+
+    <text x="1020" y="371" font-size="20" font-weight="bold">D1: Red LED</text>
+    <text x="1020" y="395">about 2 V drop</text>
+    <text x="946" y="287">Anode (+)</text>
+    <text x="946" y="308">longer leg</text>
+    <text x="946" y="433">Cathode (−)</text>
+    <text x="946" y="454">shorter leg, flat side</text>
+  </g>
+
+  <!-- Why 2200 microfarads -->
+  <rect x="60" y="620" width="520" height="200" rx="8" fill="#f1f5f9"/>
+  <g font-size="17">
+    <text x="84" y="654" font-size="20" font-weight="bold">Why 2200 µF? A bigger C1 fades slower</text>
+    <g font-weight="bold">
+      <text x="84" y="690">C1</text><text x="210" y="690">R1 × C1</text><text x="330" y="690">Fade to 10% current</text>
+    </g>
+    <text x="84" y="720">100 µF</text><text x="210" y="720">0.05 s</text><text x="330" y="720">0.1 s, looks instant</text>
+    <text x="84" y="748">1000 µF</text><text x="210" y="748">0.5 s</text><text x="330" y="748">about 1 s</text>
+    <g font-weight="bold">
+      <text x="84" y="776">2200 µF</text><text x="210" y="776">1 s</text><text x="330" y="776">about 2.5 s, easy to see</text>
+    </g>
+    <text x="84" y="804">A faint glow lasts a few seconds longer.</text>
+  </g>
+
+  <!-- What to do -->
+  <rect x="620" y="620" width="520" height="200" rx="8" fill="#f1f5f9"/>
+  <g font-size="17">
+    <text x="644" y="654" font-size="20" font-weight="bold">Try it</text>
+    <text x="644" y="690">1. Hold S1 for about 2 seconds, so C1 charges fully.</text>
+    <text x="644" y="720">2. Let go and watch the LED fade.</text>
+    <text x="644" y="750">3. Remove C1 and try again: the LED goes off at once.</text>
+    <text x="644" y="786">R2 limits the first rush of current into C1</text>
+    <text x="644" y="808">to about 9 V ÷ 100 Ω = 90 mA.</text>
+  </g>
+
+  <!-- Safety -->
+  <rect x="60" y="844" width="1080" height="76" rx="8" fill="#fdecec" stroke="#e02424" stroke-width="2"/>
+  <g font-size="17" text-anchor="middle">
+    <text x="600" y="876" font-weight="bold">Check C1’s polarity before you connect the battery. A reversed electrolytic can overheat and burst.</text>
+    <text x="600" y="902">Disconnect the battery and let the LED go dark before you change any part.</text>
+  </g>
+</svg>
