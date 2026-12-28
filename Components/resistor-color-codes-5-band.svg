@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1485" width="1050" height="1485" font-family="Arial, Helvetica, sans-serif" fill="#1f2933" role="img" aria-labelledby="t5 d5" xmlns:c2pa="http://c2pa.org/manifest"><title id="t5">5-band resistors, ±1%</title><desc id="d5">Color bands for 24 common resistor values from 10 ohm to 1 megohm, with a color key.</desc><defs><linearGradient id="Gold5" x2="0" y2="1"><stop stop-color="#8f6a12"/><stop offset=".4" stop-color="#f3dc8a"/><stop offset="1" stop-color="#8f6a12"/></linearGradient><linearGradient id="Silver5" x2="0" y2="1"><stop stop-color="#8d949b"/><stop offset=".4" stop-color="#f7f9fa"/><stop offset="1" stop-color="#8d949b"/></linearGradient></defs><rect width="1050" height="1485" fill="#fff"/>
+<text x="40" y="62" font-size="36" font-weight="bold">5-band resistors, ±1%</text>
+<text x="40" y="94" font-size="18">Read left to right. Three digits, then multiplier, then tolerance (brown, set apart).</text>
+<rect x="30" y="116" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="157" font-size="23" font-weight="bold">10 Ω</text>
+<g data-ohms="10" data-bands="5"><path d="M142 149H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="126" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="172" y="126" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="190" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="233" y="126" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="190" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="294" y="126" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="190" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Gold" x="355" y="126" width="28" height="46" fill="url(#Gold5)" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="190" font-size="15" text-anchor="middle">Gold</text>
+<rect class="band" data-c="Brown" x="441" y="126" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="190" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="208" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="249" font-size="23" font-weight="bold">22 Ω</text>
+<g data-ohms="22" data-bands="5"><path d="M142 241H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="218" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="172" y="218" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="282" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Red" x="233" y="218" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="282" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="294" y="218" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="282" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Gold" x="355" y="218" width="28" height="46" fill="url(#Gold5)" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="282" font-size="15" text-anchor="middle">Gold</text>
+<rect class="band" data-c="Brown" x="441" y="218" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="282" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="300" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="341" font-size="23" font-weight="bold">47 Ω</text>
+<g data-ohms="47" data-bands="5"><path d="M142 333H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="310" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Yellow" x="172" y="310" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="374" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Violet" x="233" y="310" width="28" height="46" fill="#9b30d9" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="374" font-size="15" text-anchor="middle">Violet</text>
+<rect class="band" data-c="Black" x="294" y="310" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="374" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Gold" x="355" y="310" width="28" height="46" fill="url(#Gold5)" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="374" font-size="15" text-anchor="middle">Gold</text>
+<rect class="band" data-c="Brown" x="441" y="310" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="374" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="392" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="433" font-size="23" font-weight="bold">100 Ω</text>
+<g data-ohms="100" data-bands="5"><path d="M142 425H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="402" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="172" y="402" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="466" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="233" y="402" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="466" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="294" y="402" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="466" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="402" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="466" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="402" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="466" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="484" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="525" font-size="23" font-weight="bold">150 Ω</text>
+<g data-ohms="150" data-bands="5"><path d="M142 517H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="494" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="172" y="494" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="558" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Green" x="233" y="494" width="28" height="46" fill="#0a9a3c" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="558" font-size="15" text-anchor="middle">Green</text>
+<rect class="band" data-c="Black" x="294" y="494" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="558" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="494" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="558" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="494" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="558" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="576" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="617" font-size="23" font-weight="bold">220 Ω</text>
+<g data-ohms="220" data-bands="5"><path d="M142 609H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="586" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="172" y="586" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="650" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Red" x="233" y="586" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="650" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="294" y="586" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="650" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="586" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="650" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="586" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="650" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="668" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="709" font-size="23" font-weight="bold">330 Ω</text>
+<g data-ohms="330" data-bands="5"><path d="M142 701H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="678" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Orange" x="172" y="678" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="742" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Orange" x="233" y="678" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="742" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Black" x="294" y="678" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="742" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="678" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="742" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="678" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="742" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="760" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="801" font-size="23" font-weight="bold">470 Ω</text>
+<g data-ohms="470" data-bands="5"><path d="M142 793H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="770" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Yellow" x="172" y="770" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="834" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Violet" x="233" y="770" width="28" height="46" fill="#9b30d9" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="834" font-size="15" text-anchor="middle">Violet</text>
+<rect class="band" data-c="Black" x="294" y="770" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="834" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="770" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="834" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="770" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="834" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="852" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="893" font-size="23" font-weight="bold">680 Ω</text>
+<g data-ohms="680" data-bands="5"><path d="M142 885H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="862" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Blue" x="172" y="862" width="28" height="46" fill="#0b46d8" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="926" font-size="15" text-anchor="middle">Blue</text>
+<rect class="band" data-c="Grey" x="233" y="862" width="28" height="46" fill="#8a8f94" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="926" font-size="15" text-anchor="middle">Grey</text>
+<rect class="band" data-c="Black" x="294" y="862" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="926" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="355" y="862" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="926" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="441" y="862" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="926" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="944" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="985" font-size="23" font-weight="bold">1 kΩ</text>
+<g data-ohms="1000" data-bands="5"><path d="M142 977H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="954" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="172" y="954" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="1018" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="233" y="954" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="1018" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="294" y="954" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="1018" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="355" y="954" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="1018" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="441" y="954" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="1018" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="1036" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="1077" font-size="23" font-weight="bold">2 kΩ</text>
+<g data-ohms="2000" data-bands="5"><path d="M142 1069H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="1046" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="172" y="1046" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="1110" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="233" y="1046" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="1110" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="294" y="1046" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="1110" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="355" y="1046" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="1110" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="441" y="1046" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="1110" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="30" y="1128" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="42" y="1169" font-size="23" font-weight="bold">2.2 kΩ</text>
+<g data-ohms="2200" data-bands="5"><path d="M142 1161H505" stroke="#8b939b" stroke-width="5"/><rect x="156" y="1138" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="172" y="1138" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="186" y="1202" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Red" x="233" y="1138" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="247" y="1202" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="294" y="1138" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="308" y="1202" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="355" y="1138" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="369" y="1202" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="441" y="1138" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="455" y="1202" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="116" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="157" font-size="23" font-weight="bold">3.3 kΩ</text>
+<g data-ohms="3300" data-bands="5"><path d="M647 149H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="126" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Orange" x="677" y="126" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="190" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Orange" x="738" y="126" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="190" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Black" x="799" y="126" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="190" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="860" y="126" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="190" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="946" y="126" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="190" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="208" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="249" font-size="23" font-weight="bold">4.7 kΩ</text>
+<g data-ohms="4700" data-bands="5"><path d="M647 241H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="218" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Yellow" x="677" y="218" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="282" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Violet" x="738" y="218" width="28" height="46" fill="#9b30d9" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="282" font-size="15" text-anchor="middle">Violet</text>
+<rect class="band" data-c="Black" x="799" y="218" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="282" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="860" y="218" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="282" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="946" y="218" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="282" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="300" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="341" font-size="23" font-weight="bold">5.1 kΩ</text>
+<g data-ohms="5100" data-bands="5"><path d="M647 333H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="310" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Green" x="677" y="310" width="28" height="46" fill="#0a9a3c" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="374" font-size="15" text-anchor="middle">Green</text>
+<rect class="band" data-c="Brown" x="738" y="310" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="374" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="799" y="310" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="374" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="860" y="310" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="374" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="946" y="310" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="374" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="392" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="433" font-size="23" font-weight="bold">6.8 kΩ</text>
+<g data-ohms="6800" data-bands="5"><path d="M647 425H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="402" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Blue" x="677" y="402" width="28" height="46" fill="#0b46d8" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="466" font-size="15" text-anchor="middle">Blue</text>
+<rect class="band" data-c="Grey" x="738" y="402" width="28" height="46" fill="#8a8f94" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="466" font-size="15" text-anchor="middle">Grey</text>
+<rect class="band" data-c="Black" x="799" y="402" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="466" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Brown" x="860" y="402" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="466" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Brown" x="946" y="402" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="466" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="484" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="525" font-size="23" font-weight="bold">10 kΩ</text>
+<g data-ohms="10000" data-bands="5"><path d="M647 517H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="494" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="677" y="494" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="558" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="738" y="494" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="558" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="799" y="494" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="558" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Red" x="860" y="494" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="558" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Brown" x="946" y="494" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="558" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="576" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="617" font-size="23" font-weight="bold">20 kΩ</text>
+<g data-ohms="20000" data-bands="5"><path d="M647 609H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="586" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="677" y="586" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="650" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="738" y="586" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="650" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="799" y="586" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="650" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Red" x="860" y="586" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="650" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Brown" x="946" y="586" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="650" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="668" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="709" font-size="23" font-weight="bold">22 kΩ</text>
+<g data-ohms="22000" data-bands="5"><path d="M647 701H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="678" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="677" y="678" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="742" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Red" x="738" y="678" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="742" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="799" y="678" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="742" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Red" x="860" y="678" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="742" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Brown" x="946" y="678" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="742" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="760" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="801" font-size="23" font-weight="bold">47 kΩ</text>
+<g data-ohms="47000" data-bands="5"><path d="M647 793H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="770" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Yellow" x="677" y="770" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="834" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Violet" x="738" y="770" width="28" height="46" fill="#9b30d9" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="834" font-size="15" text-anchor="middle">Violet</text>
+<rect class="band" data-c="Black" x="799" y="770" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="834" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Red" x="860" y="770" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="834" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Brown" x="946" y="770" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="834" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="852" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="893" font-size="23" font-weight="bold">100 kΩ</text>
+<g data-ohms="100000" data-bands="5"><path d="M647 885H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="862" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="677" y="862" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="926" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="738" y="862" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="926" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="799" y="862" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="926" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Orange" x="860" y="862" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="926" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Brown" x="946" y="862" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="926" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="944" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="985" font-size="23" font-weight="bold">220 kΩ</text>
+<g data-ohms="220000" data-bands="5"><path d="M647 977H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="954" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Red" x="677" y="954" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="1018" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Red" x="738" y="954" width="28" height="46" fill="#e3101c" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="1018" font-size="15" text-anchor="middle">Red</text>
+<rect class="band" data-c="Black" x="799" y="954" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="1018" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Orange" x="860" y="954" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="1018" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Brown" x="946" y="954" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="1018" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="1036" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="1077" font-size="23" font-weight="bold">470 kΩ</text>
+<g data-ohms="470000" data-bands="5"><path d="M647 1069H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="1046" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Yellow" x="677" y="1046" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="1110" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Violet" x="738" y="1046" width="28" height="46" fill="#9b30d9" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="1110" font-size="15" text-anchor="middle">Violet</text>
+<rect class="band" data-c="Black" x="799" y="1046" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="1110" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Orange" x="860" y="1046" width="28" height="46" fill="#ff8c00" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="1110" font-size="15" text-anchor="middle">Orange</text>
+<rect class="band" data-c="Brown" x="946" y="1046" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="1110" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<rect x="535" y="1128" width="485" height="84" rx="8" fill="#fff" stroke="#d3d9df"/>
+<text x="547" y="1169" font-size="23" font-weight="bold">1 MΩ</text>
+<g data-ohms="1000000" data-bands="5"><path d="M647 1161H1010" stroke="#8b939b" stroke-width="5"/><rect x="661" y="1138" width="335" height="46" rx="11" fill="#d9eef9" stroke="#4b535b" stroke-width="1.5"/>
+<rect class="band" data-c="Brown" x="677" y="1138" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="691" y="1202" font-size="15" text-anchor="middle">Brown</text>
+<rect class="band" data-c="Black" x="738" y="1138" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="752" y="1202" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Black" x="799" y="1138" width="28" height="46" fill="#111111" stroke="#1f2933" stroke-width="1"/>
+<text x="813" y="1202" font-size="15" text-anchor="middle">Black</text>
+<rect class="band" data-c="Yellow" x="860" y="1138" width="28" height="46" fill="#ffe600" stroke="#1f2933" stroke-width="1"/>
+<text x="874" y="1202" font-size="15" text-anchor="middle">Yellow</text>
+<rect class="band" data-c="Brown" x="946" y="1138" width="28" height="46" fill="#6b3410" stroke="#1f2933" stroke-width="1"/>
+<text x="960" y="1202" font-size="15" text-anchor="middle">Brown</text>
+</g>
+<text x="40" y="1252" font-size="22" font-weight="bold">Color key</text>
+<rect x="136" y="1265" width="66" height="28" rx="3" fill="#111111" stroke="#1f2933"/>
+<text x="169" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Black</text>
+<text x="169" y="1335" font-size="15" text-anchor="middle">0</text>
+<text x="169" y="1357" font-size="15" text-anchor="middle">×1</text>
+<text x="169" y="1379" font-size="15" text-anchor="middle"></text>
+<rect x="210" y="1265" width="66" height="28" rx="3" fill="#6b3410" stroke="#1f2933"/>
+<text x="243" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Brown</text>
+<text x="243" y="1335" font-size="15" text-anchor="middle">1</text>
+<text x="243" y="1357" font-size="15" text-anchor="middle">×10</text>
+<text x="243" y="1379" font-size="15" text-anchor="middle">±1%</text>
+<rect x="284" y="1265" width="66" height="28" rx="3" fill="#e3101c" stroke="#1f2933"/>
+<text x="317" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Red</text>
+<text x="317" y="1335" font-size="15" text-anchor="middle">2</text>
+<text x="317" y="1357" font-size="15" text-anchor="middle">×100</text>
+<text x="317" y="1379" font-size="15" text-anchor="middle">±2%</text>
+<rect x="358" y="1265" width="66" height="28" rx="3" fill="#ff8c00" stroke="#1f2933"/>
+<text x="391" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Orange</text>
+<text x="391" y="1335" font-size="15" text-anchor="middle">3</text>
+<text x="391" y="1357" font-size="15" text-anchor="middle">×1k</text>
+<text x="391" y="1379" font-size="15" text-anchor="middle"></text>
+<rect x="432" y="1265" width="66" height="28" rx="3" fill="#ffe600" stroke="#1f2933"/>
+<text x="465" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Yellow</text>
+<text x="465" y="1335" font-size="15" text-anchor="middle">4</text>
+<text x="465" y="1357" font-size="15" text-anchor="middle">×10k</text>
+<text x="465" y="1379" font-size="15" text-anchor="middle"></text>
+<rect x="506" y="1265" width="66" height="28" rx="3" fill="#0a9a3c" stroke="#1f2933"/>
+<text x="539" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Green</text>
+<text x="539" y="1335" font-size="15" text-anchor="middle">5</text>
+<text x="539" y="1357" font-size="15" text-anchor="middle">×100k</text>
+<text x="539" y="1379" font-size="15" text-anchor="middle">±0.5%</text>
+<rect x="580" y="1265" width="66" height="28" rx="3" fill="#0b46d8" stroke="#1f2933"/>
+<text x="613" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Blue</text>
+<text x="613" y="1335" font-size="15" text-anchor="middle">6</text>
+<text x="613" y="1357" font-size="15" text-anchor="middle">×1M</text>
+<text x="613" y="1379" font-size="15" text-anchor="middle">±0.25%</text>
+<rect x="654" y="1265" width="66" height="28" rx="3" fill="#9b30d9" stroke="#1f2933"/>
+<text x="687" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Violet</text>
+<text x="687" y="1335" font-size="15" text-anchor="middle">7</text>
+<text x="687" y="1357" font-size="15" text-anchor="middle">×10M</text>
+<text x="687" y="1379" font-size="15" text-anchor="middle">±0.1%</text>
+<rect x="728" y="1265" width="66" height="28" rx="3" fill="#8a8f94" stroke="#1f2933"/>
+<text x="761" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Grey</text>
+<text x="761" y="1335" font-size="15" text-anchor="middle">8</text>
+<text x="761" y="1357" font-size="15" text-anchor="middle">×100M</text>
+<text x="761" y="1379" font-size="15" text-anchor="middle"></text>
+<rect x="802" y="1265" width="66" height="28" rx="3" fill="#ffffff" stroke="#1f2933"/>
+<text x="835" y="1313" font-size="15" font-weight="bold" text-anchor="middle">White</text>
+<text x="835" y="1335" font-size="15" text-anchor="middle">9</text>
+<text x="835" y="1357" font-size="15" text-anchor="middle">×1G</text>
+<text x="835" y="1379" font-size="15" text-anchor="middle"></text>
+<rect x="876" y="1265" width="66" height="28" rx="3" fill="url(#Gold5)" stroke="#1f2933"/>
+<text x="909" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Gold</text>
+<text x="909" y="1335" font-size="15" text-anchor="middle"></text>
+<text x="909" y="1357" font-size="15" text-anchor="middle">×0.1</text>
+<text x="909" y="1379" font-size="15" text-anchor="middle">±5%</text>
+<rect x="950" y="1265" width="66" height="28" rx="3" fill="url(#Silver5)" stroke="#1f2933"/>
+<text x="983" y="1313" font-size="15" font-weight="bold" text-anchor="middle">Silver</text>
+<text x="983" y="1335" font-size="15" text-anchor="middle"></text>
+<text x="983" y="1357" font-size="15" text-anchor="middle">×0.01</text>
+<text x="983" y="1379" font-size="15" text-anchor="middle">±10%</text>
+<text x="40" y="1335" font-size="15" font-weight="bold">Digit</text>
+<text x="40" y="1357" font-size="15" font-weight="bold">Multiplier</text>
+<text x="40" y="1379" font-size="15" font-weight="bold">Tolerance</text>
+<rect x="30" y="1392" width="990" height="70" rx="8" fill="#f1f5f9"/>
+<text x="50" y="1420" font-size="17"><tspan font-weight="bold">Example:</tspan> Yellow 4, violet 7, black 0, red ×100 = 47 kΩ, brown ±1%.</text>
+<text x="50" y="1447" font-size="17"><tspan font-weight="bold">Which end first?</tspan> If brown is on both ends, start opposite the wider gap, and confirm with a multimeter.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NWMzMTQyNi0xNjgxLTQ5MTgtOGQ1My01YTcxMjU2MzliMTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAgfVGInUip0KiaEjEGOK6cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNDNjNDIwMy1hN2E3LTQ2YzEtYTYwOC01ZTY2MmViMDM2NzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNos7jsP+nf3shtIjVbdQ1CDwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg94ARNN34jBCMuKZm/sYmgLwcP1FO3IXyAxwyPf2fiQekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBD51hdd/tPCfEEybO/UvM0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEPe2niyWuXdpcUGNFUk2injEH2k/fl94fIK8NEydhteZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZX5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg1YzMxNDI2LTE2ODEtNDkxOC04ZDUzLTVhNzEyNTYzOWIxOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY4NzUwZGNjLWFkZDEtNDg3OS1iYzIzLTllM2Q1ZTU1MTE5NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD3gBE03fiMEIy4pmb+xiaAvBw/UU7chfIDHDI9/Z+JB6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWtcMUtEB5tZkmLrbU+q0/gwEcuTaiJApbtbNdeuaZg+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggydjFysvtAPieIOR19tWLFz8AV8K/R+rp5Z2UdyKhPa90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPE77v/2+ADQ8xTtXxFjYRDtSo4Ed3I1avL/GDvzOyJf4fngMXgmHNQn7McAHmKoVRkLX6owMGtBc3nBUOIlyh8=</c2pa:manifest></metadata></svg>
